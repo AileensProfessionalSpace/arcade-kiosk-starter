@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arcade Kiosk</title>
+  <link rel="stylesheet" href="./global.css">
+  <!-- YOUR CODE: connect script.js on the next line -->
+
+</head>
+<body>
+  <header class="kiosk-header">
+    <h1>Arcade Kiosk</h1>
+    <p class="tagline">Trade your tickets for prizes!</p>
+  </header>
+
+  <p id="bonus-banner" class="bonus" hidden>DOUBLE TICKET NIGHT</p>
+
+  <main class="kiosk">
+    <section class="player-card">
+      <h2>Player Card</h2>
+      <p class="label">Player</p>
+      <p id="player-name">Pixel Pat</p>
+      <p class="label">Tickets</p>
+      <p id="tickets">120</p>
+      <p class="status">Ready to play</p>
+    </section>
+
+    <section class="prize-shelf">
+      <h2>Prize Shelf</h2>
+      <ul id="prize-list">
+        <li class="prize">Giant Panda Plush</li>
+        <li class="prize">Glow Yo-Yo</li>
+        <li class="prize">Bouncy Ball</li>
+        <li class="prize">Sticker Pack</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="kiosk-footer">
+    <p>Arcade Kiosk &middot; West-MEC Coding</p>
+  </footer>
+</body>
+</html>

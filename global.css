@@ -1,0 +1,162 @@
+/* Arcade Kiosk. Days 1-2: you only write JavaScript. Day 3: you pick the colors here too. */
+:root {
+  /* Dark theme (the default). Day 3: pick your own colors. */
+  --bg: #1b1440;
+  --card: #2a2160;
+  --accent: #ff4fa3;
+  --accent-2: #3fd0ff;
+  --highlight: #ffd23f;
+  --text: #f4f1ff;
+}
+
+/* Day 3 YOUR CODE: the light theme.
+   JavaScript adds the class "light" to <body>.
+   Make a .light rule here that gives the SAME 6 variables light-mode colors. */
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.kiosk-header {
+  padding: 24px 16px;
+  text-align: center;
+  border-bottom: 4px solid var(--accent);
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  color: var(--accent-2);
+  letter-spacing: 2px;
+}
+
+.tagline {
+  margin: 8px 0 0;
+  color: var(--highlight);
+}
+
+.kiosk {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.player-card,
+.prize-shelf {
+  background: var(--card);
+  border: 3px solid var(--accent-2);
+  border-radius: 12px;
+  padding: 16px 24px;
+}
+
+h2 {
+  margin-top: 0;
+  color: var(--accent);
+}
+
+.label {
+  margin: 12px 0 0;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  color: var(--accent-2);
+}
+
+#player-name,
+#tickets {
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.status {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--accent-2);
+  color: var(--bg);
+  font-weight: bold;
+}
+
+#prize-list {
+  padding-left: 20px;
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+.kiosk-footer {
+  text-align: center;
+  padding: 16px;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+/* Classes for later days: JavaScript will add and remove these. */
+.highlight {
+  color: var(--highlight);
+  font-weight: bold;
+}
+
+.low-tickets {
+  border-color: var(--accent);
+}
+
+.hidden {
+  display: none;
+}
+
+.theme-badge {
+  display: inline-block;
+  margin: 12px 0 0;
+  padding: 4px 12px;
+  border: 2px solid var(--accent);
+  border-radius: 999px;
+  font-weight: bold;
+}
+
+.theme-button {
+  margin: 12px 0 0 8px;
+  padding: 6px 14px;
+  border: 2px solid var(--accent-2);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--text);
+  font: inherit;
+}
+
+.theme-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.bonus {
+  margin: 0;
+  padding: 10px;
+  text-align: center;
+  background: var(--highlight);
+  color: var(--bg);
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+@media (min-width: 1024px) {
+  .kiosk {
+    flex-direction: row;
+  }
+
+  .player-card,
+  .prize-shelf {
+    flex: 1;
+  }
+}
